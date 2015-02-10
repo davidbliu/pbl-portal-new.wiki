@@ -1,7 +1,15 @@
 Welcome to the PBL Portal wiki!
 
-## Navigating Portal
+### Navigating Portal
 -[Tabling](https://github.com/davidbliu/pbl-portal-new/wiki/Tabling)
+- Members
+- Points
+- Commitments(Maybe put under tabling?)
 
-## Database 
+### Database 
+
+### Deliberations
+
+
+
 
