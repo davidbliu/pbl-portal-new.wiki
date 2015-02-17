@@ -8,10 +8,8 @@ Welcome to the PBL Portal wiki!
 
 ### Database 
 
-### Deliberations
+### Subprojects
 
-### Swipey
-
-### Assassins
-
-- [Assassins Repo](https://github.com/davidbliu/pbl-assassins)
+- [Assassins](https://github.com/davidbliu/pbl-assassins)
+- Swipey
+- Deliberations
