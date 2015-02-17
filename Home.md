@@ -11,3 +11,7 @@ Welcome to the PBL Portal wiki!
 ### Deliberations
 
 ### Swipey
+
+### Assassins
+
+[Assassins Repo](https://github.com/davidbliu/pbl-assassins)
