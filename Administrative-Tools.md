@@ -8,6 +8,8 @@ Table of contents (tools)
 
 # Generating tabling schedules
 
+GENERATE TABLING BEFORE SUNDAY NOON
+
 # Managing events
 
 ### Importing events
