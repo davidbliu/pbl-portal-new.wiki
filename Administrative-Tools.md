@@ -1,10 +1,10 @@
-Table of contents (tools)
-- generating tabling schedules
-- importing events from google calendar
-- maintaining pbl's member database
-- setting event points and modifying point values
-- managing attendance
-- other (deliberations, etc)
+Table of Contents (tools)
+- Generating tabling schedules
+- Importing events from google calendar
+- Maintaining pbl's member database
+- Setting event points and modifying point values
+- Managing attendance
+- Other (deliberations, etc)
 
 # Generating tabling schedules
 
@@ -13,5 +13,5 @@ GENERATE TABLING BEFORE SUNDAY NOON
 # Managing events
 
 ### Importing events
- - events are imported from the __Official Events Calendar__
- - click on officer tools and > 
+ - Events are imported from the __Official Events Calendar__
+ - Click on officer tools and > 
