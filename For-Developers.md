@@ -24,6 +24,16 @@
 
 # Backing up postgres db
 
+### ec2 (2/23/2015)
+ - ssh into ec2 machine
+   - ssh -i boomboompow.pem ubuntu@54.191.89.26
+ - backup the db
+   - pg_dump -h localhost -p 5432 -U david ucbpblmembersportal_development > month_day_year.dump
+ - scp the dump file onto your machine
+   - exit the ec2 machine
+   - scp -i boomboompow.pem ubuntu@54.191.89.26:/home/ubuntu/month_day_year.dump .
+   - you can change . to whatever location on your machine you'd like to save it to
+ - __put the dump file somewhere public__
 # Miscellaneous stuff
 ### kill all processes running on same port
 kill $(lsof -i tcp:3000 | tail -n +2 | awk '{ print $2 }')
