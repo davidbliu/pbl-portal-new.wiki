@@ -34,6 +34,8 @@
    - scp -i boomboompow.pem ubuntu@54.191.89.26:/home/ubuntu/month_day_year.dump .
    - you can change . to whatever location on your machine you'd like to save it to
  - __put the dump file somewhere public__
+
+
 # Miscellaneous stuff
 ### kill all processes running on same port
 kill $(lsof -i tcp:3000 | tail -n +2 | awk '{ print $2 }')
