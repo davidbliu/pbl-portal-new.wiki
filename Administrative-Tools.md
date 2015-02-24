@@ -10,6 +10,6 @@ Table of contents (tools)
 
 # Managing events
 
-### importing events
+### Importing events
  - events are imported from the __Official Events Calendar__
  - click on officer tools and > 
