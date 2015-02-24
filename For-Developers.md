@@ -9,7 +9,7 @@
     sudo docker run -d --name='postgres-django' -p 5432:5432 -v /local_volume_name:/data -e USER="david" -e  DB="ucbpblmembersportal_development" -e PASS="password" davidbliu/postgres
     - createdb -h localhost -p 5432 -U david ucbpblmembersportal_development
     - load old dumped data into database
-    - '''psql -h localhost -p 5432 -U david ucbpblmembersportal_development < end_of_fall_2014.dump'''
+    - `psql -h localhost -p 5432 -U david ucbpblmembersportal_development < end_of_fall_2014.dump'''
  - pull portal from github
  - modify setenv.sh file in project root
    - set correct PG_PORT (usually its 5432 unless u changed it)
