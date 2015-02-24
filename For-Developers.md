@@ -6,7 +6,7 @@
     - for example mkdir /local_volume_name
  - run postgres db
     - docker pull davidbliu/postgres
-    - sudo docker run -d --name='postgres-django' -p 5432:5432 -v /local_volume_name:/data -e USER="david" -e  DB="ucbpblmembersportal_development" -e PASS="password" davidbliu/postgres
+    sudo docker run -d --name='postgres-django' -p 5432:5432 -v /local_volume_name:/data -e USER="david" -e  DB="ucbpblmembersportal_development" -e PASS="password" davidbliu/postgres
     - createdb -h localhost -p 5432 -U david ucbpblmembersportal_development
     - load old dumped data into database
     - psql -h localhost -p 5432 -U david ucbpblmembersportal_development < end_of_fall_2014.dump
