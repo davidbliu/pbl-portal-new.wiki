@@ -6,8 +6,10 @@
     - for example mkdir /local_volume_name
  - run postgres db
     - docker pull davidbliu/postgres
-    sudo docker run -d --name='postgres-django' -p 5432:5432 -v /local_volume_name:/data -e USER="david" -e  DB="ucbpblmembersportal_development" -e PASS="password" davidbliu/postgres
+    - sudo docker run -d --name='postgres-django' -p 5432:5432 -v /local_volume_name:/data -e USER="david" -e  DB="ucbpblmembersportal_development" -e PASS="password" davidbliu/postgres
     - createdb -h localhost -p 5432 -U david ucbpblmembersportal_development
+    - if you need to download postgres client:
+      - sudo apt-get install postgresql-9.3 postgresql-client-9.3
     - load old dumped data into database
     - psql -h localhost -p 5432 -U david ucbpblmembersportal_development < end_of_fall_2014.dump'''
  - pull portal from github
@@ -21,3 +23,12 @@
 # Deployment
 
 # Backing up postgres db
+
+# Miscellaneous stuff
+### kill all processes running on same port
+kill $(lsof -i tcp:3000 | tail -n +2 | awk '{ print $2 }')
+
+### killing a nohup process
+ - ps -ef |grep nohup
+ - got process id 22182
+ - kill -9 22182
