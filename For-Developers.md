@@ -1,7 +1,7 @@
 # Setting Up The Portal
 [video of dliu settting up portal](https://www.youtube.com/watch?v=XS_W59F4xFI&list=UUHdL3RoDfjRWCpDVYfJ0-5w)
 
-### steps to setting up the portal
+### steps to setting up the portal locally
  - make a volume where you want to store db data
     - for example mkdir /local_volume_name
  - run postgres db
