@@ -1,3 +1,5 @@
+**Instructions for Generating Tabling**
+
 1. Go to http://portal.berkeley-pbl.com/tabling/options
 
 2. Click "Add Chairs" and "Add CMs"
