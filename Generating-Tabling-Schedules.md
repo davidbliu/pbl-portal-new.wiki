@@ -15,4 +15,4 @@
 
 * To clear tabling slots, click on "Clear Slots" on the generating tabling page.
 * Make sure you don't click "Add Chairs" or "Add CMs" twice as that will create duplicate members in the list. If this happens, click "Clear List".
-* **** MAKE SURE TO GENERATE TABLING BEFORE SUNDAY NOON.
+* **MAKE SURE TO GENERATE TABLING BEFORE SUNDAY NOON.**
