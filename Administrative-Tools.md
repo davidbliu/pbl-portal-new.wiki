@@ -10,6 +10,8 @@ Table of Contents (tools)
 
 [Generating Tabling Instructions](https://github.com/davidbliu/pbl-portal-new/wiki/Generating-Tabling-Schedules)
 
+Note: Make sure you generate tabling before Sunday noon on the week of tabling.
+
 # Managing events
 
 ### Importing events
