@@ -1,4 +1,4 @@
-**Instructions For Generating Tabling**
+### Instructions For Generating Tabling
 
 1. Go to http://portal.berkeley-pbl.com/tabling/options
 
