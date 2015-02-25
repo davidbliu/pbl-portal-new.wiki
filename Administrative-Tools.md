@@ -6,7 +6,7 @@ Table of Contents (tools)
 - Managing attendance
 - Other (deliberations, etc)
 
-# Generating tabling schedules
+# Generating Tabling Schedules
 
 GENERATE TABLING BEFORE SUNDAY NOON
 
