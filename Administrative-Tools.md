@@ -8,7 +8,7 @@ Table of Contents (tools)
 
 # Generating Tabling Schedules
 
-GENERATE TABLING BEFORE SUNDAY NOON
+[Generating Tabling Instructions](https://github.com/davidbliu/pbl-portal-new/wiki/Generating-Tabling-Schedules)
 
 # Managing events
 
