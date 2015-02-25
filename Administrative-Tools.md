@@ -6,14 +6,19 @@ Table of Contents (tools)
 - Managing attendance
 - Other (deliberations, etc)
 
-# Generating Tabling Schedules
+# Tabling
 
 [Generating Tabling Instructions](https://github.com/davidbliu/pbl-portal-new/wiki/Generating-Tabling-Schedules)
 
 Note: Make sure you generate tabling before Sunday noon on the week of tabling.
 
-# Managing events
+# Managing Events
 
 ### Importing events
  - Events are imported from the __Official Events Calendar__
  - Click on officer tools and > 
+
+# Managing Members
+
+### Confirming Members
+
