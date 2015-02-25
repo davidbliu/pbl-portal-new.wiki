@@ -21,4 +21,4 @@ Note: Make sure you generate tabling before Sunday noon on the week of tabling.
 # Managing Members
 
 ### Confirming Members
-
+ - http://portal.berkeley-pbl.com/members/confirm_new
