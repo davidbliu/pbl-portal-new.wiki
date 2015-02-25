@@ -2,6 +2,8 @@
 
 ### Links
  - [Trello (Task Management Board)](https://trello.com/b/2edx8me6/pbl)
+ - [Administrator/VP of Operations Guidebook](https://github.com/davidbliu/pbl-portal-new/wiki/Administrative-Tools)
+ - [Developer Guidebook](https://github.com/davidbliu/pbl-portal-new/wiki/For-Developers)
 
 ### Navigating Portal
 - [Tabling](https://github.com/davidbliu/pbl-portal-new/wiki/Tabling)
