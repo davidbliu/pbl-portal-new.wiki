@@ -1,3 +1,31 @@
+# Overview of Tools We Use
+
+## Docker
+
+Docker allows you to build, ship and run applications easily. Dockerized applications can be run by any machine that knows how to run docker containers, so it limits the amount of configuration management you need to do. 
+
+for example, if the portal is developed on person A's machine and requires environment variables X, Y, Z to be set a certain way and specific versions of rails and each gem to be installed you can specify this in your Dockerfile and build your docker container. now when you run this application on ec2 or wherever you choose to host the application you dont need to worry about configuring the machine specifically to fit the needs of your application because docker is insulating your application.
+
+for more resources to understand docker look here
+ - [Docker Website](https://www.docker.com/whatisdocker/)
+ - [Base Docker Rails Image](https://github.com/docker-training/notes)
+   - We actually used this one for the current __pbl-portal-new__
+ - [Base Docker Wordpress Image](https://github.com/tutumcloud/tutum-docker-wordpress)
+
+## Database
+Your database the data of your application. For example saving members, events, attendance history, points, etc...
+
+we are using a postgres database.
+
+## Ruby on Rails
+framework for developing web applications
+
+## EC2 (or any other hosting environment)
+Hosts our web applications
+
+## Wordpress
+
+
 # Setting Up The Portal
 [video of dliu settting up portal](https://www.youtube.com/watch?v=XS_W59F4xFI&list=UUHdL3RoDfjRWCpDVYfJ0-5w)
 
@@ -20,29 +48,7 @@
  - rails s
  - should now be able to see portal ish
 
-# Overview of Tools We Use
-
-## Docker
-
-Docker allows you to build, ship and run applications easily. Dockerized applications can be run by any machine that knows how to run docker containers, so it limits the amount of configuration management you need to do. 
-
-for example, if the portal is developed on person A's machine and requires environment variables X, Y, Z to be set a certain way and specific versions of rails and each gem to be installed you can specify this in your Dockerfile and build your docker container. now when you run this application on ec2 or wherever you choose to host the application you dont need to worry about configuring the machine specifically to fit the needs of your application because docker is insulating your application.
-
-for more resources to understand docker look here
- - [Docker Website](https://www.docker.com/whatisdocker/)
- - [Base Docker Rails Image](https://github.com/docker-training/notes)
-   - We actually used this one for the current __pbl-portal-new__
-   
-
-## Database
-Your database the data of your application. For example saving members, events, attendance history, points, etc...
-
-we are using a postgres database.
-
-## Ruby on Rails
-framework for developing web applications
-
-
+ 
 # Convenience Things
 ## Backing up postgres db
 
