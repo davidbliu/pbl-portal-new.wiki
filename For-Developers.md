@@ -20,7 +20,15 @@
  - rails s
  - should now be able to see portal ish
 
-# Deployment
+# Overview of Tools We Use
+## Database
+Your database the data of your application. For example saving members, events, attendance history, points, etc...
+
+we are using a postgres database
+
+## Ruby on Rails
+framework for developing web applications
+
 
 # Backing up postgres db
 
