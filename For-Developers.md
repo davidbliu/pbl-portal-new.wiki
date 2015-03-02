@@ -21,16 +21,30 @@
  - should now be able to see portal ish
 
 # Overview of Tools We Use
+
+## Docker
+
+Docker allows you to build, ship and run applications easily. Dockerized applications can be run by any machine that knows how to run docker containers, so it limits the amount of configuration management you need to do. 
+
+for example, if the portal is developed on person A's machine and requires environment variables X, Y, Z to be set a certain way and specific versions of rails and each gem to be installed you can specify this in your Dockerfile and build your docker container. now when you run this application on ec2 or wherever you choose to host the application you dont need to worry about configuring the machine specifically to fit the needs of your application because docker is insulating your application.
+
+for more resources to understand docker look here
+ - [Docker Website](https://www.docker.com/whatisdocker/)
+ - [Base Docker Rails Image](https://github.com/docker-training/notes)
+   - We actually used this one for the current __pbl-portal-new__
+   
+
 ## Database
 Your database the data of your application. For example saving members, events, attendance history, points, etc...
 
-we are using a postgres database
+we are using a postgres database.
 
 ## Ruby on Rails
 framework for developing web applications
 
 
-# Backing up postgres db
+# Convenience Things
+## Backing up postgres db
 
 ### ec2 (2/23/2015)
  - ssh into ec2 machine
@@ -44,11 +58,10 @@ framework for developing web applications
  - __put the dump file somewhere public__
 
 
-# Miscellaneous stuff
-### kill all processes running on same port
+## kill all processes running on same port
 kill $(lsof -i tcp:3000 | tail -n +2 | awk '{ print $2 }')
 
-### killing a nohup process
+## killing a nohup process
  - ps -ef |grep nohup
  - got process id 22182
  - kill -9 22182
