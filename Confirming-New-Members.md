@@ -2,5 +2,5 @@
 2. Select from the respective drop-down boxes, Committee and Position, and check the 'Approve?' checkbox.
 3. Click 'Approve Checked Members' button.
 
-### NOTES
+### Notes
 DO NOT CLICK DESTROY (This is for developers)
