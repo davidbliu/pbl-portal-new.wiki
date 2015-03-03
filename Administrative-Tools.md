@@ -19,6 +19,4 @@ Note: Make sure you generate tabling before Sunday noon on the week of tabling.
  - Click on officer tools and > 
 
 # Managing Members
-
-
-### [Confirming Members](https://github.com/davidbliu/pbl-portal-new/wiki/Confirming-New-Members)
+- [Confirming Members](https://github.com/davidbliu/pbl-portal-new/wiki/Confirming-New-Members)
