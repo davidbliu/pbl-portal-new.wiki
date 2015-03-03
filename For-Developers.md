@@ -15,7 +15,20 @@ for more resources to understand docker look here
 ## Database
 Your database the data of your application. For example saving members, events, attendance history, points, etc...
 
-we are using a postgres database.
+
+
+### Postgres
+
+We are using a Postgres database
+
+ - docker pull davidbliu/postgres
+ - docker run davidbliu/postgres
+   - need to set environment variables and ports for this to work
+   - p 5432:5432 
+   - v /local_volume_name:/data 
+   - e USER="david" 
+   - e DB="ucbpblmembersportal_development" 
+   - e PASS="password" davidbliu/postgres
 
 ## Ruby on Rails
 framework for developing web applications
@@ -29,7 +42,7 @@ Hosts our web applications
 # Setting Up The Portal
 [video of dliu settting up portal](https://www.youtube.com/watch?v=XS_W59F4xFI&list=UUHdL3RoDfjRWCpDVYfJ0-5w)
 
-### steps to setting up the portal locally
+### Steps to setting up the portal locally
  - make a volume where you want to store db data
     - for example mkdir /local_volume_name
  - run postgres db
@@ -48,7 +61,7 @@ Hosts our web applications
  - rails s
  - should now be able to see portal ish
 
- 
+
 # Convenience Things
 ## Backing up postgres db
 
@@ -71,3 +84,9 @@ kill $(lsof -i tcp:3000 | tail -n +2 | awk '{ print $2 }')
  - ps -ef |grep nohup
  - got process id 22182
  - kill -9 22182
+
+## windows
+
+- __cant install thin__
+  - eventmachine changed was 1.0.3 
+- libv8 change
