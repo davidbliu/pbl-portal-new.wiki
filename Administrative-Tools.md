@@ -18,7 +18,7 @@ Note: Make sure you generate tabling before Sunday noon on the week of tabling.
  - Events are imported from the __Official Events Calendar__
  - Click on officer tools and > Manage Events
  - Click Pull Google Events
- - New events will show up as highlighted, and then click Sync Google Events
+ - New events will show up as highlighted yellow, and then click Sync These Events
 
 
 
