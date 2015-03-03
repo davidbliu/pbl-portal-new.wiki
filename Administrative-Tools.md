@@ -16,7 +16,11 @@ Note: Make sure you generate tabling before Sunday noon on the week of tabling.
 
 ### Importing events
  - Events are imported from the __Official Events Calendar__
- - Click on officer tools and > 
+ - Click on officer tools and > Manage Events
+ - Click Pull Google Events
+ - New events will show up as highlighted, and then click Sync Google Events
+
+
 
 # Managing Members
 - [Confirming New Members Instructions](https://github.com/davidbliu/pbl-portal-new/wiki/Confirming-New-Members)
