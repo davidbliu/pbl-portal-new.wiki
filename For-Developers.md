@@ -15,8 +15,6 @@ for more resources to understand docker look here
 ## Database
 Your database the data of your application. For example saving members, events, attendance history, points, etc...
 
-
-
 ### Postgres
 
 We are using a Postgres database
@@ -69,7 +67,7 @@ Hosts our web applications
  - ssh into ec2 machine
    - ssh -i boomboompow.pem ubuntu@54.191.89.26
  - backup the db
-   - pg_dump -h localhost -p 5432 -U david ucbpblmembersportal_development > month_day_year.dump
+   - pg_dump -h localhost -p 5433 -U david ucbpblmembersportal_development > month_day_year.dump
  - scp the dump file onto your machine
    - exit the ec2 machine
    - scp -i boomboompow.pem ubuntu@54.191.89.26:/home/ubuntu/month_day_year.dump .
